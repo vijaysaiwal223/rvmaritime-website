@@ -64,6 +64,8 @@ img {
   padding: 14px var(--space-page);
   background: rgba(255, 255, 255, 0.94);
   border-bottom: 1px solid var(--line);
+  box-shadow: 0 4px 18px rgba(16, 24, 40, 0.04);
+  backdrop-filter: blur(16px);
 }
 
 .site-header-inner {
@@ -74,6 +76,12 @@ img {
   width: 100%;
   max-width: var(--content);
   margin: 0 auto;
+}
+
+@media (min-width: 981px) and (max-width: 1279px) {
+  .site-header-inner {
+    grid-template-columns: auto 1fr;
+  }
 }
 
 .brand {
@@ -220,10 +228,17 @@ img {
   max-width: 18ch;
   margin: 0;
   font-size: var(--text-display);
-  font-weight: 500;
+  font-weight: 700;
   line-height: 1.05;
-  letter-spacing: 0;
+  letter-spacing: -0.035em;
   text-wrap: balance;
+}
+
+.hero-eyebrow {
+  margin-bottom: 20px;
+  border-color: rgba(255, 255, 255, 0.28);
+  color: #fff;
+  background: rgba(255, 255, 255, 0.12);
 }
 
 .hero-copy {
@@ -255,6 +270,7 @@ img {
   border-radius: 12px;
   background: rgba(255, 255, 255, 0.16);
   box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(12px);
 }
 
 .hero-panel div {
@@ -794,7 +810,7 @@ section {
   gap: clamp(40px, 7vw, 92px);
   align-items: start;
   padding: clamp(80px, 8vw, 120px) max(var(--space-page), calc((100vw - var(--content)) / 2));
-  background: #fff;
+  background: linear-gradient(180deg, #fff 0%, #f7f9fc 100%);
 }
 
 .contact h2 {
@@ -834,7 +850,7 @@ section {
   padding: clamp(24px, 3vw, 32px);
   border: 1px solid var(--line);
   border-radius: 16px;
-  background: var(--soft);
+  background: #fff;
   box-shadow: var(--shadow-lg);
 }
 
@@ -876,6 +892,31 @@ section {
 
 .contact-form textarea {
   resize: vertical;
+}
+
+.contact .contact-form-note {
+  margin: -6px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.contact .contact-form-note.is-error {
+  color: var(--red-dark);
+}
+
+.contact-form button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.contact-form-trap {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
 }
 
 .site-footer {
@@ -984,6 +1025,25 @@ section {
 .footer-cta:hover {
   background: var(--red-dark);
   transform: translateY(-1px);
+}
+
+.footer-social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  margin-top: 20px;
+}
+
+.footer-social-links a {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-social-links a:hover {
+  color: #fff;
 }
 
 .footer-bottom {

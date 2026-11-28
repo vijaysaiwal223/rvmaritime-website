@@ -41,7 +41,7 @@ export function Navbar5() {
           <img src="/assets/rv-maritime-logo.jpeg" alt="R V Maritime Private Limited logo" />
         </a>
 
-        <NavigationMenu className="hidden justify-self-center lg:flex">
+        <NavigationMenu className="hidden justify-self-center xl:flex">
           <NavigationMenuList>
             <NavigationMenuItem>
               <NavigationMenuTrigger>Services</NavigationMenuTrigger>
@@ -70,11 +70,20 @@ export function Navbar5() {
           </NavigationMenuList>
         </NavigationMenu>
 
-        <a href="/#contact" className={cn(buttonVariants(), "hidden justify-self-end lg:inline-flex")}>Enquire Now</a>
+        <div className="hidden items-center justify-self-end gap-2 xl:flex">
+          <a
+            href="/rv-maritime-company-brochure.pdf"
+            download="RV Maritime — Company Brochure.pdf"
+            className={buttonVariants({ variant: "outline" })}
+          >
+            Download Brochure
+          </a>
+          <a href="/#contact" className={buttonVariants()}>Enquire Now</a>
+        </div>
 
         <Sheet>
           <SheetTrigger asChild>
-            <Button className="justify-self-end lg:hidden" variant="outline" size="icon" aria-label="Open navigation menu">
+            <Button className="justify-self-end xl:hidden" variant="outline" size="icon" aria-label="Open navigation menu">
               <Menu aria-hidden="true" />
             </Button>
           </SheetTrigger>
@@ -116,9 +125,20 @@ export function Navbar5() {
                 ))}
               </div>
 
-              <SheetClose asChild>
-                <a href="/#contact" className={cn(buttonVariants(), "mt-5 w-full")}>Enquire Now</a>
-              </SheetClose>
+              <div className="mt-5 grid gap-2">
+                <SheetClose asChild>
+                  <a
+                    href="/rv-maritime-company-brochure.pdf"
+                    download="RV Maritime — Company Brochure.pdf"
+                    className={cn(buttonVariants({ variant: "outline" }), "w-full")}
+                  >
+                    Download Brochure
+                  </a>
+                </SheetClose>
+                <SheetClose asChild>
+                  <a href="/#contact" className={cn(buttonVariants(), "w-full")}>Enquire Now</a>
+                </SheetClose>
+              </div>
             </nav>
           </SheetContent>
         </Sheet>

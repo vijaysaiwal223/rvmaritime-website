@@ -65,11 +65,11 @@ export function ServicesGrid() {
       {services.map(({ title, description, icon: Icon }) => (
         <Card
           key={title}
-          className="group min-h-64 p-6 transition duration-200 ease-out hover:-translate-y-0.5 hover:border-line-strong hover:shadow-lg"
+          className="group min-h-64 rounded-2xl p-7 transition duration-200 ease-out hover:-translate-y-1 hover:border-red/25 hover:shadow-lg"
         >
           <CardContent>
-            <div className="flex size-11 items-center justify-center rounded-lg border border-red/20 bg-red/10 text-red-dark">
-              <Icon aria-hidden="true" className="size-5" strokeWidth={1.8} />
+            <div className="flex size-12 items-center justify-center rounded-xl border border-red/20 bg-red/10 text-red-dark transition-colors duration-200 group-hover:bg-red group-hover:text-white">
+              <Icon aria-hidden="true" className="size-6" strokeWidth={1.8} />
             </div>
             <CardHeader className="mt-6">
               <CardTitle>{title}</CardTitle>

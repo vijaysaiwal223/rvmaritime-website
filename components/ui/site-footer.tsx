@@ -30,6 +30,15 @@ export function SiteFooter() {
             <span>Need vessel support?</span>
             <p>Share the vessel name, port, ETA, and scope of work for a quick service plan.</p>
             <a className="footer-cta" href="/#contact">Send Enquiry</a>
+            <div className="footer-social-links">
+              <a href="https://www.linkedin.com/company/r-v-maritime/" target="_blank" rel="noopener noreferrer" aria-label="R V Maritime on LinkedIn">
+                LinkedIn
+              </a>
+              <a href="https://wa.me/919099181515" target="_blank" rel="noopener noreferrer" aria-label="Contact R V Maritime on WhatsApp">
+                WhatsApp
+              </a>
+              <a href="mailto:rvm@rvmaritime.com">Email</a>
+            </div>
           </div>
         </div>
         <div className="footer-bottom">

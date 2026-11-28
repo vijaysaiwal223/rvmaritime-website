@@ -1,6 +1,7 @@
 import { ServicesGrid } from "@/components/ui/services-grid";
 import { Navbar5 } from "@/components/ui/navbar-5";
 import { SiteFooter } from "@/components/ui/site-footer";
+import { ContactForm } from "@/components/contact-form";
 
 const ports = ["Alang", "Bhavnagar", "Kandla", "Mundra", "Jamnagar", "Mumbai", "Cochin", "Vizag", "Paradip", "Haldia"];
 
@@ -30,6 +31,7 @@ export default function Home() {
           </video>
           <div className="hero-overlay" />
           <div className="hero-content">
+            <p className="eyebrow hero-eyebrow">Marine services across India</p>
             <h1>Marine spare parts supplier and engineering services</h1>
             <p className="hero-copy">
              R.V. Maritime supplies marine spare parts and engineering solutions for vessel owners, operators, and recycling partners—helping keep operations safe, efficient, and on schedule.
@@ -157,23 +159,7 @@ export default function Home() {
               <span>Recycling coordination</span>
             </div>
           </div>
-          <form className="contact-form">
-            <label>Name<input type="text" name="name" placeholder="Your name" /></label>
-            <label>Email<input type="email" name="email" placeholder="you@example.com" /></label>
-            <label>
-              Service Required
-              <select name="service" defaultValue="Ship agency">
-                <option>Ship agency</option>
-                <option>Ship recycling support</option>
-                <option>Marine spares</option>
-                <option>Ship chandling</option>
-                <option>Cargo or tank services</option>
-                <option>Other maritime support</option>
-              </select>
-            </label>
-            <label>Message<textarea name="message" rows={4} placeholder="Vessel name, port, ETA, and requirements" /></label>
-            <button type="submit">Send Enquiry</button>
-          </form>
+          <ContactForm />
         </section>
       </main>
 
